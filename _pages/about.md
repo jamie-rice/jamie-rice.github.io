@@ -6,11 +6,10 @@ subtitle: Documenting bits and pieces that interest me in the field of Cyber Sec
 
 profile:
   align: right
-  image: jamie-cn-tower.jpg
+  image: linkedin-pic-copy.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>📍 Toronto, Canada 🇨🇦 </p>
-    <p> From Dundee, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 </p>
+    <p>📍 Toronto, Canada 🇨🇦 From Dundee, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿</p>
 
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -27,28 +26,31 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hellooo, I’m Jamie Rice 👋🏻
+Hello, my name is Jamie 👋🏻
 
-This website will mainly focus on Cyber Security topics, but it certainly will not be limited to just this, stick around to see what else I end up writing about 🧐
+This is where I'll be posting bits and pieces about what I'm working on, along with anything else that interests me.
 
-💻 
-A bit on my career so far and what I am looking for next: 
+**A bit about me**
 
- I am a Security engineer with experience in Application Security & DevSecOps Automation. I spent just over a year at my previous role before moving to Toronto with my girlfriend. I am currently studying for the OSCP whilst I settle into a new life in Toronto and continue job searching and upskilling in Application Security too.
+I'm a Security Engineer with experience in Application Security, Web Penetration Testing and DevSecOps Automation. I spent just over a year in my previous role at Blackford before moving to Toronto with my girlfriend to support her PhD studies.
 
-I have a Bsc in Information Systems from Heriot-Watt in Edinburgh. and an MSc In Ethical Hacking & Cyber Security from Abertay University in Dundee. 
- 
- Roles I am looking for include - but certainly not limited too are … 
- 
- - Application / Product Security Engineer
- - Any Offensive Security role (Offensive Security testing, Pen Testing, also 'Purple Teaming' etc)
- - Security / Vulnerability Research 
+I took a career break for the first half of 2026 to settle into life across the Atlantic (and fall in love with Toronto). In July, I began studying full-time for the OSCP. With the exam now scheduled for early 2027, I'm looking for new opportunities.
 
-I do love all things Cyber Security though so please get in touch if you have any opportunities.
+**Education**
 
-😎
-Some of my other interests include running, football (⚽️), producing music (although I have had less time for this recently), becoming a big Baseball convert and getting distracted by flightradar24 ✈️.  
+- BSc in Information Systems – Heriot-Watt University, Edinburgh
+- MSc in Ethical Hacking & Cyber Security – Abertay University, Dundee
 
+**What I'm looking for**
 
-For any questions please reach out to me at : jamierice033@gmail.com
+I'm looking for roles in the following areas, but I'd be keen to hear about any interesting opportunities:
 
+- Application Security
+- Offensive Security
+- Security Research
+
+**Outside of work**
+
+I enjoy running, making music, strategy games, football (Liverpool) and – for my sins, given the Jays' 2026 season – baseball.
+
+If you have any questions, feel free to reach out at jamierice033@gmail.com.
