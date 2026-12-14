@@ -16,18 +16,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-application-security-learning-materials",
-        
-          title: "Application Security Learning Materials",
-        
-        description: "Some of my favourite resources to learn with, putting my procrastination to some use.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/resources/";
-          
-        },
-      },{id: "books-the-godfather",
+        },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
