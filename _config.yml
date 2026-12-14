@@ -208,6 +208,8 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - site-drafts/
+  - CLAUDE.md
   - assets/json/resume.json
   - purgecss.config.js
   - README.md

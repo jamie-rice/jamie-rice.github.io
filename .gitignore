@@ -12,3 +12,7 @@ node_modules/
 vendor
 .idea
 .venv
+
+# Private drafts and Claude notes (never pushed)
+site-drafts/
+CLAUDE.md
