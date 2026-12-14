@@ -6,7 +6,7 @@ subtitle: Security Engineer · Application Security · Offensive Security
 
 profile:
   align: right
-  image: linkedin-pic-copy.jpg
+  image: jamie-profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>📍 Toronto, Canada 🇨🇦 From Dundee, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿</p>
