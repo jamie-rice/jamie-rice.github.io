@@ -50,9 +50,7 @@ layout: default
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled and site.posts.size > 0 %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
+      <h2>latest posts</h2>
       {% include latest_posts.liquid %}
     {% endif %}
 

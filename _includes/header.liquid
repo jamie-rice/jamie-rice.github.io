@@ -59,7 +59,12 @@
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null %}
+            {% assign nav_has_posts = true %}
+            {% if p.nav_requires_category %}
+              {% assign nav_category_posts = site.categories[p.nav_requires_category] | size %}
+              {% if nav_category_posts == 0 %}{% assign nav_has_posts = false %}{% endif %}
+            {% endif %}
+            {% if p.nav and p.autogen == null and nav_has_posts %}
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
@@ -102,8 +107,8 @@
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
-                  {%- elsif p.permalink contains '/blog/' -%}
-                    {%- assign url = '/blog/' -%}
+                  {%- elsif p.pagination and p.pagination.enabled -%}
+                    {%- assign url = p.url | remove: 'index.html' -%}
                   {%- else -%}
                     {%- assign url = p.url -%}
                   {%- endif %}

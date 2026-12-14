@@ -95,7 +95,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 
 blog_name: Jamie's Security # blog_name will be displayed in your blog page
 blog_description: Write-ups, research and notes from my work in cyber security.
-permalink: /blog/:year/:title/
+permalink: /:categories/:year/:title/ # e.g. /write-ups/2027/my-post/ or /research/2027/my-post/
 lsi: false # produce an index for related posts
 
 # Pagination
@@ -208,7 +208,6 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
-  - _pages/CTF Write-ups.md # hidden until the first write-up is ready
   - assets/json/resume.json
   - purgecss.config.js
   - README.md
@@ -270,11 +269,10 @@ terser:
 
 jekyll-archives:
   posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+    enabled: [year, tags] # category pages are the Write-ups and Research pages themselves
     permalinks:
-      year: "/blog/:year/"
-      tags: "/blog/:type/:name/"
-      categories: "/blog/:type/:name/"
+      year: "/archive/:year/"
+      tags: "/tag/:name/"
 #  books:
 #    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
