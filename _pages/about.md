@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Documenting bits and pieces that interest me in the field of Cyber Security 😄
+subtitle: Security Engineer · Application Security · Offensive Security
 
 profile:
   align: right

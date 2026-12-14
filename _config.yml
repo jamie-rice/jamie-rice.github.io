@@ -93,8 +93,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: JR's Security # blog_name will be displayed in your blog page
-blog_description: Security Research and other tech related / adjacent interests of mine.
+blog_name: Jamie's Security # blog_name will be displayed in your blog page
+blog_description: Write-ups, research and notes from my work in cyber security.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -208,6 +208,8 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _pages/CTF Write-ups.md # hidden until the first write-up is ready
+  - assets/json/resume.json
   - purgecss.config.js
   - README.md
   - readme_preview/
