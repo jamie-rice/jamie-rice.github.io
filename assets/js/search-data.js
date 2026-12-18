@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-research",
+  },{id: "nav-write-ups",
+          title: "write-ups",
+          description: "Boxes, CTFs and hands-on security challenges.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/write-ups/index.html";
+          },
+        },{id: "nav-research",
           title: "research",
           description: "Deep dives into application security, offensive security and AI security.",
           section: "Navigation",
