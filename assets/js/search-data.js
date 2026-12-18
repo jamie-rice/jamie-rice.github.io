@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/index.html";
           },
-        },{
+        },{id: "post-boxes-boxes-christmas-and-more-boxes",
+        
+          title: "Boxes, Boxes, Christmas, and More Boxes",
+        
+        description: "A public challenge to finish Lainkusanagi&#39;s OSCP-like list of Hack The Box and Proving Grounds Practice boxes before my OSCP exam on 3rd of February 2027.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/write-ups/2026/boxes-boxes-christmas-and-more-boxes/";
+          
+        },
+      },{
         id: 'social-rss',
         title: 'RSS Feed',
         section: 'Socials',
