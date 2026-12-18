@@ -5,6 +5,7 @@ title: write-ups
 heading: Write-ups
 subheading: Boxes, CTFs and hands-on security challenges.
 description: Boxes, CTFs and hands-on security challenges.
+nav: true
 nav_order: 1
 nav_requires_category: write-ups # only shown in the menu once a post has "category: write-ups"
 pagination:
