@@ -17,15 +17,16 @@ I'm starting new contract work at the beginning of the year, I'd also quite like
 
 ## The lists
 
-For those who aren't familiar, these are the lists.
+For those who aren't familiar, these are the lists (click an image to enlarge it).
 
-### Hack The Box
-
-{% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/lainkusanagi-htb-list.png" class="img-fluid rounded z-depth-1" alt="Lainkusanagi's OSCP-like Hack The Box list, split into Linux, Windows, and Active Directory and Networks boxes" %}
-
-### Proving Grounds Practice
-
-{% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/lainkusanagi-pg-practice-list.png" class="img-fluid rounded z-depth-1" alt="Lainkusanagi's OSCP-like Proving Grounds Practice list, split into Linux, Windows, and Active Directory and Networks boxes" %}
+<div class="row justify-content-center">
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/lainkusanagi-htb-list.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Hack The Box" alt="Lainkusanagi's OSCP-like Hack The Box list, split into Linux, Windows, and Active Directory and Networks boxes" %}
+  </div>
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/lainkusanagi-pg-practice-list.png" class="img-fluid rounded z-depth-1" zoomable=true caption="Proving Grounds Practice" alt="Lainkusanagi's OSCP-like Proving Grounds Practice list, split into Linux, Windows, and Active Directory and Networks boxes" %}
+  </div>
+</div>
 
 ## Approach
 
