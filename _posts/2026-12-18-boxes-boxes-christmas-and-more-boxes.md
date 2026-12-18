@@ -5,14 +5,10 @@ date: 2026-12-18 12:00:00
 description: A public challenge to finish Lainkusanagi's OSCP-like list of Hack The Box and Proving Grounds Practice boxes before my OSCP exam on 3rd of February 2027.
 category: write-ups
 tags: [oscp-prep, htb, proving-grounds, challenge]
-og_image: https://jamie-rice.github.io/assets/img/posts/oscp-box-challenge/oscp-christmas-tree-preview.png
+og_image: https://jamie-rice.github.io/assets/img/posts/oscp-box-challenge/oscp-christmas-tree-banner.png
 ---
 
-<div class="row justify-content-center">
-  <div class="col-sm-6">
-    {% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/oscp-christmas-tree.png" class="img-fluid" alt="A Christmas tree with an OSCP+ badge as the star, decorated with Hack The Box and OffSec Proving Grounds boxes" %}
-  </div>
-</div>
+{% include figure.liquid loading="eager" path="assets/img/posts/oscp-box-challenge/oscp-christmas-tree-banner.png" class="img-fluid rounded z-depth-1" alt="A Christmas tree with an OSCP+ badge as the star, decorated with Hack The Box and OffSec Proving Grounds boxes" %}
 
 After studying for and completing the PEN-200 course, one thing was clear: my methodology needed work, and the best way to build that is hands-on. Between a job search, working through the actual course content and every other life thing, it was hard to commit to doing boxes regularly and getting the reps in.
 
